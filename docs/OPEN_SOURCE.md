@@ -115,7 +115,25 @@ GET {VITE_UPDATE_API}?device=windows|android&version=<当前版本号>&client=<�
 
 ---
 
-## 五、开源仓库的初始发布建议
+## 五、GitHub Releases 安装包分发
+
+开源仓库的安装包通过 **GitHub Releases** 分发（不把二进制文件提交到 git 仓库）。当前最新 Release：
+
+- 页面：<https://github.com/fengqiao57/echocat/releases/tag/v0.1.6>
+- 资产（7 个）：
+  - Windows 六件套：`EchoCat-0.1.6-win64-setup.exe`、`EchoCat-0.1.6-win64-portable.zip`、`EchoCat-0.1.6-win64-setup-with-env.exe`、`EchoCat-0.1.6-win64-portable-with-env.zip`、`EchoCat-0.1.6-win64-setup-offline.exe`、`EchoCat-0.1.6-win64-setup-with-env-offline.exe`
+  - Android：`EchoCat-0.1.5-android-arm64.apk`
+
+发布新版本时：
+
+1. 构建 APK 与 Windows 六件套；
+2. 在 GitHub 创建对应 tag 的 Release，上传 7 个文件并填写更新说明（可从 `CHANGELOG.md` 复制）；
+3. 同步更新 `README.md` / `README.en.md` 中的下载链接、版本号与校验信息；
+4. 不要把 APK / exe / zip 直接提交进 git 仓库。
+
+---
+
+## 六、开源仓库的初始发布建议
 
 ```powershell
 cd echocat

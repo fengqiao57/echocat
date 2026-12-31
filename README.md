@@ -33,6 +33,29 @@
 
 ---
 
+## 下载安装包
+
+当前版本：**Windows v0.1.6** / **Android v0.1.5**。
+
+**[前往 GitHub Releases 查看并下载全部安装包](https://github.com/fengqiao57/echocat/releases/tag/v0.1.6)**
+
+### Windows 0.1.6（Windows 10 / 11 x64）
+
+- [EchoCat-0.1.6-win64-setup.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup.exe) — 轻量安装版（系统需已有 WebView2；适合已安装 OBS / VB-Cable 或只用本地播放）
+- [EchoCat-0.1.6-win64-portable.zip](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-portable.zip) — 轻量便携版（免安装，解压即用，复用系统 WebView2）
+- [EchoCat-0.1.6-win64-setup-with-env.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-with-env.exe) — 内置环境版（附带 OBS Studio + VB-Cable，首次启动可自动安装）
+- [EchoCat-0.1.6-win64-portable-with-env.zip](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-portable-with-env.zip) — 内置环境便携版（免安装，内含 OBS + VB-Cable 安装程序）
+- [EchoCat-0.1.6-win64-setup-offline.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-offline.exe) — 内置 WebView2 版（适合缺少 WebView2 的老系统 / 精简系统）
+- [EchoCat-0.1.6-win64-setup-with-env-offline.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-with-env-offline.exe) — 全离线版（WebView2 + OBS Studio + VB-Cable 全内置）
+
+### Android 0.1.5（Android 8.0+，arm64）
+
+- [EchoCat-0.1.5-android-arm64.apk](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.5-android-arm64.apk) — Android 手机端 APK（arm64-v8a）
+
+> 内置运行环境的安装包体积较大，请按需选择；也可从源码自行构建（见下文）。
+
+---
+
 ## 传声猫是什么？
 
 传声猫（EchoCat）是一个 **Windows 电脑端 + Android 手机端** 配合使用的本地外设工具：

@@ -33,6 +33,29 @@
 
 ---
 
+## Downloads
+
+Current versions: **Windows v0.1.6** / **Android v0.1.5**.
+
+**[Open GitHub Releases to download all packages](https://github.com/fengqiao57/echocat/releases/tag/v0.1.6)**
+
+### Windows 0.1.6 (Windows 10 / 11 x64)
+
+- [EchoCat-0.1.6-win64-setup.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup.exe) — light installer (requires WebView2 Runtime; for PCs that already have OBS / VB-Cable or local playback only)
+- [EchoCat-0.1.6-win64-portable.zip](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-portable.zip) — light portable build (no install, uses system WebView2)
+- [EchoCat-0.1.6-win64-setup-with-env.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-with-env.exe) — bundled environment installer (includes OBS Studio + VB-Cable, can auto-install on first launch)
+- [EchoCat-0.1.6-win64-portable-with-env.zip](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-portable-with-env.zip) — bundled environment portable zip (contains OBS + VB-Cable installers)
+- [EchoCat-0.1.6-win64-setup-offline.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-offline.exe) — offline WebView2 installer (for older / trimmed Windows without WebView2)
+- [EchoCat-0.1.6-win64-setup-with-env-offline.exe](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.6-win64-setup-with-env-offline.exe) — fully offline installer (WebView2 + OBS Studio + VB-Cable bundled)
+
+### Android 0.1.5 (Android 8.0+, arm64)
+
+- [EchoCat-0.1.5-android-arm64.apk](https://github.com/fengqiao57/echocat/releases/download/v0.1.6/EchoCat-0.1.5-android-arm64.apk) — Android APK (arm64-v8a)
+
+> Packages that bundle OBS / VB-Cable are large; pick the one you need, or build from source below.
+
+---
+
 ## What is EchoCat?
 
 EchoCat is a local peripheral tool that works as a pair of **Windows desktop** and **Android mobile** apps:
