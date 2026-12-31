@@ -1,0 +1,18 @@
+[package]
+name = "linkcast-video"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LinkCast 视频层：像素格式转换、OBS 虚拟摄像头写入"
+
+[dependencies]
+anyhow.workspace = true
+log.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+] }

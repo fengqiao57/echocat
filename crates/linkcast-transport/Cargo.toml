@@ -1,0 +1,12 @@
+[package]
+name = "linkcast-transport"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LinkCast 媒体传输层：UDP 分片、重组、丢包检测、FEC"
+
+[dependencies]
+log.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true

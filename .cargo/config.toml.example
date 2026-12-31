@@ -1,0 +1,26 @@
+# 复制本文件为 .cargo/config.toml，并把 NDK 路径改成你本机的实际路径（该文件已被 .gitignore 忽略）
+# Android 交叉编译配置
+#
+# NDK 28.2，API level 21（Android 5.0，覆盖 99%+ 设备）
+#
+# 注意：Cargo 不支持在 config.toml 里用 `[env.aarch64-linux-android]`
+# 这种带连字符的子表（会报 "could not load config key"）。
+# 因此 C/C++ 编译器环境变量通过 build-android.ps1 脚本设置。
+#
+# 这里只配置 linkers（target 表允许连字符键）。
+
+[env]
+ANDROID_NDK_HOME = "C:/Android/Sdk/ndk/28.2.13676358"
+ANDROID_NDK_ROOT = "C:/Android/Sdk/ndk/28.2.13676358"
+
+[target.aarch64-linux-android]
+linker = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android21-clang.cmd"
+ar = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+
+[target.armv7-linux-androideabi]
+linker = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/armv7a-linux-androideabi21-clang.cmd"
+ar = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+
+[target.x86_64-linux-android]
+linker = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/x86_64-linux-android21-clang.cmd"
+ar = "C:/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"

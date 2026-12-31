@@ -1,0 +1,24 @@
+[package]
+name = "linkcast-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LinkCast 音频层：设备枚举、WASAPI 回环采集、虚拟声卡写入"
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-core = "0.58"
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Media_Audio",
+    "Win32_Media_Audio_Endpoints",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Variant",
+    "Win32_UI_Shell_PropertiesSystem",
+    "Win32_Devices_FunctionDiscovery",
+    "implement",
+] }

@@ -1,0 +1,31 @@
+[package]
+name = "linkcast-mobile-app"
+version = "0.1.5"
+edition.workspace = true
+license.workspace = true
+description = "LinkCast Android Tauri 外壳"
+
+[lib]
+# Android 需要 cdylib（liblinkcast_mobile_app.so 由 Gradle 打包）
+# 同时保留 rlib 供桌面调试用
+name = "linkcast_mobile_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+linkcast-mobile = { path = "..", features = ["tauri-commands"] }
+
+# 关键：custom-protocol 特性把前端资源嵌入二进制。
+# 不启用时 Tauri 会去请求 devUrl（http://localhost:1430），
+# 在手机上必然白屏报 "Fatal: sending request for url"。
+tauri = { version = "2", features = ["custom-protocol"] }
+tauri-plugin-opener = "2"
+env_logger.workspace = true
+log.workspace = true
+
+[features]
+# 与 Tauri 桌面端一致：默认启用 custom-protocol
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

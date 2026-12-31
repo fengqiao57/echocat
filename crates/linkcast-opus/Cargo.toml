@@ -1,0 +1,15 @@
+[package]
+name = "linkcast-opus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LinkCast 音频编解码：Opus 封装、PCM 重采样、静音检测"
+
+[dependencies]
+anyhow.workspace = true
+log.workspace = true
+
+[dependencies.opus]
+# audiopus_sys 会编译 libopus 的 C 源码，需要 C 编译器（MinGW / NDK clang）。
+# 注意：不能用 default-features=false，否则会关闭静态链接特性。
+version = "0.3"

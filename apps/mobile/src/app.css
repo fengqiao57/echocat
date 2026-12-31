@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body,
+  #app {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    /* 禁止选中文本更像原生应用，但允许输入框选择 */
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  input,
+  textarea,
+  .selectable {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  /* 细滚动条 */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-ink-300;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-400;
+    background-clip: content-box;
+  }
+
+  /* 焦点可见性：键盘用户友好，鼠标点击不出现难看描边 */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-400/60 ring-offset-2 ring-offset-ink-50;
+  }
+}
+
+@layer components {
+  /* 卡片：统一的白色面 + 极细边 + 柔和阴影 */
+  .card {
+    @apply rounded-3xl border border-ink-200/70 bg-white shadow-soft;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 ease-spring hover:-translate-y-0.5 hover:shadow-lift;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl px-4 py-2.5
+           text-sm font-medium transition-all duration-200 ease-spring
+           disabled:cursor-not-allowed disabled:opacity-45;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-soft
+           hover:bg-brand-700 hover:shadow-glow active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-ink-600 hover:bg-ink-100 hover:text-ink-900 active:scale-[0.98];
+  }
+
+  .btn-soft {
+    @apply btn border border-ink-200 bg-white text-ink-700 shadow-soft
+           hover:border-ink-300 hover:bg-ink-50 active:scale-[0.98];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1
+           text-[11px] font-medium leading-none;
+  }
+
+  .label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-400;
+  }
+
+  .stat-value {
+    @apply font-mono text-2xl font-semibold tabular-nums tracking-tight text-ink-900;
+  }
+
+  /* 骨架屏 */
+  .skeleton {
+    @apply rounded-xl bg-gradient-to-r from-ink-100 via-ink-200/60 to-ink-100 bg-[length:200%_100%] animate-shimmer;
+  }
+}
+
+@layer utilities {
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+  /* 数字等宽，避免刷新时抖动 */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Rust 端生成的二维码 SVG 自带 width/height 属性，
+     必须强制它跟随容器，否则会撑破卡片。 */
+  .qrcode svg {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+/* 减少动效偏好 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

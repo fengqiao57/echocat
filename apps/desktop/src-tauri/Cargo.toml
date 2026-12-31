@@ -1,0 +1,47 @@
+[package]
+name = "linkcast-desktop"
+version = "0.1.6"
+edition.workspace = true
+license.workspace = true
+description = "LinkCast Windows 接收端"
+
+[lib]
+name = "linkcast_desktop_lib"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+linkcast-core = { path = "../../../crates/linkcast-core" }
+linkcast-transport = { path = "../../../crates/linkcast-transport" }
+linkcast-codec = { path = "../../../crates/linkcast-codec" }
+linkcast-opus = { path = "../../../crates/linkcast-opus" }
+
+[target.'cfg(windows)'.dependencies]
+linkcast-audio = { path = "../../../crates/linkcast-audio" }
+linkcast-video = { path = "../../../crates/linkcast-video" }
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Networking_WinSock",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+] }
+
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true
+env_logger.workspace = true
+uuid.workspace = true
+rand.workspace = true
+qrcode.workspace = true
+
+# Tauri（桌面端）
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
