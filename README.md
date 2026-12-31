@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/logo.png" alt="传声猫 EchoCat Logo" width="112" height="112">
+</p>
+
 # 传声猫 EchoCat
 
 **简体中文** | [English](README.en.md)
@@ -12,6 +16,20 @@
 - 开源协议：[MIT License](LICENSE)
 
 > 说明：项目内部代码、包名和历史文档沿用 **LinkCast** 名称；对用户呈现的产品名为 **传声猫 / EchoCat**。
+
+---
+
+## 界面截图
+
+<p align="center">
+  <img src="docs/images/desktop-app.png" alt="Windows 桌面端：正在传输、媒体管线与扫码连接" width="760">
+</p>
+<p align="center"><sub>Windows 桌面端 · 实时统计、媒体管线与扫码连接</sub></p>
+
+<p align="center">
+  <img src="docs/images/mobile-app.png" alt="Android 手机端：推流状态、分享开关与切换摄像头" width="280">
+</p>
+<p align="center"><sub>Android 手机端 · 推流状态、分享开关、前后摄像头切换与扬声器音路</sub></p>
 
 ---
 

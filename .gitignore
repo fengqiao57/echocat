@@ -5,6 +5,7 @@
 # Node
 node_modules/
 dist/
+dist-preview/
 *.local
 
 # 本地环境 / 私有网站 / 发布产物（不要提交）

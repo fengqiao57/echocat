@@ -10,11 +10,11 @@ type Any = any;
 // ---- mock 数据（结构与 Rust 侧一致）----
 const device = {
   id: "pc-001",
-  name: "DESKTOP-4AC50LL 的电脑",
+  name: "我的电脑",
   role: "desktop",
   capabilities: { camera: false, microphone: false, speaker: false, system_audio: true },
   platform: "windows",
-  app_version: "0.1.0",
+  app_version: "0.1.6",
   protocol_version: 1,
 };
 
@@ -26,7 +26,7 @@ const phones = [
       role: "phone",
       capabilities: { camera: true, microphone: true, speaker: true, system_audio: false },
       platform: "android",
-      app_version: "0.1.0",
+      app_version: "0.1.5",
       protocol_version: 1,
     },
     address: "192.168.1.23:47120",
@@ -37,11 +37,11 @@ const phones = [
   {
     device: {
       id: "ph-002",
-      name: "iPhone 15 Pro",
+      name: "红米 K70",
       role: "phone",
-      capabilities: { camera: true, microphone: true, speaker: false, system_audio: false },
-      platform: "ios",
-      app_version: "0.1.0",
+      capabilities: { camera: true, microphone: true, speaker: true, system_audio: false },
+      platform: "android",
+      app_version: "0.1.5",
       protocol_version: 1,
     },
     address: "192.168.1.51:47120",
@@ -67,7 +67,7 @@ const streamingSession = {
     localIp: "192.168.1.10",
     session: { state: "idle" },
     phones,
-    version: "0.1.0",
+    version: "0.1.6",
   },
   phones,
   session: streamingSession,
@@ -82,12 +82,12 @@ const streamingSession = {
   },
   pairingQrSvg: MOCK_QR_SVG,
   onboarding: {
-    complete: false,
+    complete: true,
     steps: [
       { id: "same_wifi", title: "让手机和电脑连同一个 Wi-Fi", description: "打开手机上的 LinkCast，它会自动出现在电脑的设备列表里", done: true, action_label: null, url: null },
       { id: "obs", title: "安装 OBS Studio（提供虚拟摄像头）", description: "安装后重启一次，会议软件里就会出现「OBS Virtual Camera」", done: true, action_label: null, url: null },
-      { id: "vbcable", title: "安装 VB-Cable（提供虚拟声卡）", description: "安装后重启一次，会议软件里就能选「CABLE Output」作为麦克风", done: false, action_label: "下载 VB-Cable", url: "https://vb-audio.com/Cable/" },
-      { id: "meeting", title: "在会议软件里选择设备", description: "摄像头选「OBS Virtual Camera」，麦克风选「CABLE Output」", done: false, action_label: null, url: null },
+      { id: "vbcable", title: "安装 VB-Cable（提供虚拟声卡）", description: "安装后重启一次，会议软件里就能选「CABLE Output」作为麦克风", done: true, action_label: null, url: null },
+      { id: "meeting", title: "在会议软件里选择设备", description: "摄像头选「OBS Virtual Camera」，麦克风选「CABLE Output」", done: true, action_label: null, url: null },
     ],
   },
 };

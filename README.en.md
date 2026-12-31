@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/logo.png" alt="EchoCat Logo" width="112" height="112">
+</p>
+
 # EchoCat
 
 [简体中文](README.md) | **English**
@@ -12,6 +16,20 @@
 - License: [MIT License](LICENSE)
 
 > Note: internal crate names, package names and older documents still use the codename **LinkCast**; the user-facing product name is **传声猫 / EchoCat**.
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/images/desktop-app.png" alt="EchoCat Windows desktop app: streaming stats, media pipeline and QR pairing" width="760">
+</p>
+<p align="center"><sub>Windows desktop · live stats, media pipeline and QR pairing</sub></p>
+
+<p align="center">
+  <img src="docs/images/mobile-app.png" alt="EchoCat Android app: streaming status, share toggles and camera switch" width="280">
+</p>
+<p align="center"><sub>Android app · streaming status, share toggles, front/rear camera switch and speaker route</sub></p>
 
 ---
 
